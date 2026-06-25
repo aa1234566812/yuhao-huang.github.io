@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  
+  <!-- SEO Meta Tags -->
+  <title>黃宇豪 Yu-Hao Huang | 物聯網 & 全端自動化工程師 個人履歷作品集</title>
+  <meta name="description" content="擁有 8 年以上自動化與工業控制系統經驗，熟悉 SCADA、PLC、設備監控及工廠資訊整合。近年致力於結合 ASP.NET Core Web API、React 與 SQL Server，推動 OT 與 IT 的完美融合，提升生產效率與智慧製造管理。">
+  <meta name="keywords" content="黃宇豪, IoT Engineer, Automation Engineer, Full Stack Developer, 物聯網工程師, 自動化工程師, SCADA, PLC, C#, ASP.NET Core, React, SQL Server, 工業4.0">
+  <meta name="author" content="黃宇豪 Yu-Hao Huang">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yuhao-huang.github.io/">
+  <meta property="og:title" content="黃宇豪 Yu-Hao Huang | 物聯網 & 全端自動化工程師">
+  <meta property="og:description" content="結合 8 年工業自動化經驗與現代全端 IT 技術，提供高質感的工廠智慧化與物聯網系統解決方案。">
+  <meta property="og:image" content="assets/project-dashboard.png">
+
+  <!-- FontAwesome Icons for modern visuals -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background decorative glowing blobs -->
+  <div class="bg-blob blob-1"></div>
+  <div class="bg-blob blob-2"></div>
+  <div class="bg-blob blob-3"></div>
+
+  <!-- --- Header / Navbar --- -->
+  <header class="header" id="header">
+    <div class="container nav-container">
+      <a href="#home" class="logo">
+        <i class="fa-solid fa-microchip"></i> HYH.dev
+      </a>
+      
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#home" class="nav-link active">首頁</a>
+        <a href="#about" class="nav-link">關於我</a>
+        <a href="#skills" class="nav-link">專業技能</a>
+        <a href="#portfolio" class="nav-link">專案作品</a>
+        <a href="#certifications" class="nav-link">證照與語言</a>
+        <a href="#contact" class="nav-link">聯絡我</a>
+      </nav>
+
+      <div class="nav-controls">
+        <!-- Light/Dark Mode Switcher -->
+        <button class="theme-toggle" id="theme-toggle" aria-label="切換深淺色主題">
+          <i class="fa-solid fa-moon moon-icon"></i>
+          <i class="fa-solid fa-sun sun-icon"></i>
+        </button>
+        <!-- Mobile Menu Toggle Button -->
+        <button class="menu-toggle" id="menu-toggle" aria-label="打開選單">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- --- Hero Section --- -->
+  <section class="section hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-content reveal active">
+        <span class="hero-tagline">OT & IT Convergence</span>
+        <h1 class="hero-name">我是 <span>黃宇豪</span></h1>
+        <h2 class="hero-title">
+          Yu-Hao Huang | 
+          <span id="typewriter" data-words='["物聯網工程師", "Project Engineer", "Automation Engineer", "Full-Stack Developer"]'></span><span class="typed-cursor">|</span>
+        </h2>
+        <p class="hero-description">
+          具有 8 年以上工業自動化與自動控制系統經驗。精通 SCADA、PLC 與工廠端設備整合，並積極結合後端 ASP.NET Core、前端 React 以及資料庫技術，為企業量身打造高效、穩定的物聯網及設備履歷管理平台。
+        </p>
+        
+        <!-- Metadata table -->
+        <div class="hero-meta-grid">
+          <div class="hero-meta-item">
+            <div class="hero-meta-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="hero-meta-info">
+              <span>居住地 Location</span>
+              <strong>台灣, 高雄市 kaohsiung City</strong>
+            </div>
+          </div>
+          <div class="hero-meta-item">
+            <div class="hero-meta-icon"><i class="fa-solid fa-briefcase"></i></div>
+            <div class="hero-meta-info">
+              <span>工作經驗 Experience</span>
+              <strong>9+ 年 自動化與系統整合</strong>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#portfolio" class="btn btn-primary"><i class="fa-solid fa-diagram-project"></i> 瀏覽專案作品</a>
+          <a href="#contact" class="btn btn-secondary"><i class="fa-solid fa-envelope"></i> 聯絡我</a>
+        </div>
+      </div>
+      
+      <div class="hero-visual reveal active">
+        <div class="hero-image-wrapper">
+          <img src="assets/hero-illustration.png" alt="黃宇豪的物聯網自動化示意圖" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- About Section --- -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2 class="section-title reveal">關於我 <span>About Me</span></h2>
+      <div class="about-grid">
+        <div class="about-profile reveal">
+          <div class="glass-card">
+            <h3 class="about-sub-title"><i class="fa-solid fa-user-gear"></i> 個人簡介</h3>
+            <p class="about-text">
+              在自動化與工業控制領域深耕 8 年，曾主導多個工廠級 SCADA 系統建置與設備監控整合專案，對於 PLC 程式開發、多種通訊協定（Modbus, OPC UA）有極深涉獵。
+            </p>
+            <br>
+            <p class="about-text">
+              深知傳統工業（OT）與現代資訊技術（IT）結合的龐大潛力，近年深入研習軟體全端開發技術，包含 ASP.NET Core API 開發、React 響應式前端與 SQL Server 資料庫設計，致力以全方位視角打破 OT 與 IT 隔閡，實踐真正的工業物聯網（IIoT）。
+            </p>
+          </div>
+          
+          <div class="glass-card">
+            <h3 class="about-sub-title"><i class="fa-solid fa-graduation-cap"></i> 教育背景</h3>
+            <div class="about-education">
+              <div class="edu-card">
+                <div class="edu-school">國立大學 電機工程學系</div>
+                <div class="edu-dept">學士學位 Bachelor of Science</div>
+                <div class="edu-year">2014 - 2018</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-career reveal">
+          <div class="glass-card h-100">
+            <h3 class="about-sub-title"><i class="fa-solid fa-briefcase"></i> 工作經歷</h3>
+            <div class="experience-timeline">
+              <div class="timeline-item">
+                <div class="timeline-header">
+                  <div class="timeline-comp">自動化與智慧製造科技公司</div>
+                  <div class="timeline-role-date">
+                    <span class="timeline-role">高級自動化工程師 / 專案工程師</span>
+                    <span class="timeline-date">2022 ~ Present</span>
+                  </div>
+                </div>
+                <div class="timeline-content">
+                  <h4>主要工作內容與實績：</h4>
+                  <ul class="timeline-list">
+                    <li>SCADA 系統設計與大型中央監控平台建置。</li>
+                    <li>PLC/HMI 控制程式撰寫與現場設備通訊偵錯。</li>
+                    <li>整合 Modbus、Ethernet/IP、OPC UA 控制協定。</li>
+                    <li>多系統 API 與資料庫數據介接，整合工廠端數據。</li>
+                    <li>擔任專案經理，控管開發時程與跨部門協調。</li>
+                  </ul>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Skills Section --- -->
+  <section class="section" id="skills">
+    <div class="container">
+      <h2 class="section-title reveal">專業技能 <span>Skills</span></h2>
+      
+      <div class="skills-grid">
+        <!-- Category 1: Industrial Automation -->
+        <div class="glass-card skill-card reveal">
+          <h3 class="skill-category-title"><i class="fa-solid fa-robot"></i> 工業自動化 (OT)</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">SCADA / WinCC 系統建置</span>
+                <span class="skill-percentage">90%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-skill="90%"></div>
+              </div>
+            </div>
+            
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">PLC 程式開發與控制器整合</span>
+                <span class="skill-percentage">90%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-skill="90%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">工業通訊協定 (Modbus RTU/TCP)</span>
+                <span class="skill-percentage">95%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-skill="95%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">設備整合與協定介接 (OPC UA, Ethernet/IP)</span>
+                <span class="skill-percentage">80%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-skill="80%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category 2: Backend Development -->
+        <div class="glass-card skill-card reveal">
+          <h3 class="skill-category-title"><i class="fa-solid fa-code"></i> 後端開發 (Backend)</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">C# 程式設計</span>
+                <span class="skill-percentage">90%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-skill="90%"></div>
+              </div>
+            </div>
+            
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">ASP.NET Core Web API</span>
+                <span class="skill-percentage">85%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-skill="85%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Entity Framework Core ORM</span>
+                <span class="skill-percentage">80%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-skill="80%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">RESTful API 設計規範</span>
+                <span class="skill-percentage">90%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-skill="90%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category 3: Frontend Development -->
+        <div class="glass-card skill-card reveal">
+          <h3 class="skill-category-title"><i class="fa-solid fa-laptop-code"></i> 前端網頁 (Frontend)</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">React 框架開發</span>
+                <span class="skill-percentage">75%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-skill="75%"></div>
+              </div>
+            </div>
+            
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">JavaScript & TypeScript</span>
+                <span class="skill-percentage">80%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-skill="80%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">CSS3 & Tailwind CSS & Ant Design</span>
+                <span class="skill-percentage">85%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-skill="85%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Category 4: Database & Others -->
+        <div class="glass-card skill-card reveal">
+          <h3 class="skill-category-title"><i class="fa-solid fa-gears"></i> 資料庫與其他 (Database & Tools)</h3>
+          <div class="skill-list">
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">SQL Server & SSMS 系統管理</span>
+                <span class="skill-percentage">85%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-skill="85%"></div>
+              </div>
+            </div>
+            
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Git / GitHub 版本控制</span>
+                <span class="skill-percentage">90%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-skill="90%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">Docker 容器化部署</span>
+                <span class="skill-percentage">75%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-skill="75%"></div>
+              </div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span class="skill-name">AutoCAD 工程繪圖</span>
+                <span class="skill-percentage">80%</span>
+              </div>
+              <div class="skill-bar-bg">
+                <div class="skill-bar-fill" data-skill="80%"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Portfolio Section --- -->
+  <section class="section" id="portfolio">
+    <div class="container">
+      <h2 class="section-title reveal">專案作品 <span>Portfolio</span></h2>
+      
+      <div class="projects-grid">
+        <!-- Main Project Card -->
+        <div class="glass-card project-card reveal">
+          <div class="project-image-side">
+            <img src="assets/project-dashboard.png" alt="工廠設備履歷管理系統介面模擬圖" loading="lazy">
+          </div>
+          
+          <div class="project-info-side">
+            <span class="project-tag">智慧製造/工業物聯網專案</span>
+            <h3 class="project-title">工廠設備履歷管理系統</h3>
+            <p class="project-desc">
+              專為中大型工廠建立之設備全生命週期管理平台，解決傳統紙本抄寫及數據孤島問題。提供人員即時設備查詢、狀態追蹤、異常回報、以及定期維護保養紀錄管理，將機台數據結構化。
+            </p>
+            
+            <div class="project-tech">
+              <span class="tech-pill">ASP.NET Core Web API</span>
+              <span class="tech-pill">React</span>
+              <span class="tech-pill">SQL Server</span>
+              <span class="tech-pill">Entity Framework</span>
+              <span class="tech-pill">Ant Design</span>
+            </div>
+
+            <div class="project-section-block">
+              <h5>我的貢獻 My Contributions</h5>
+              <ul class="project-contribute-list">
+                <li>資料庫 Schema 與關聯設計</li>
+                <li>RESTful API 開發與整合測試</li>
+                <li>React 響應式使用者介面設計</li>
+                <li>RBAC (角色型) 權限管理機制實作</li>
+              </ul>
+            </div>
+
+            <div class="project-section-block">
+              <h5>專案成果 Key Outcomes</h5>
+              <ul class="project-outcome-list">
+                <li>設備即時狀態查詢效率提升 75%</li>
+                <li>全面數位化，減少 90% 紙本作業</li>
+                <li>精準追蹤停機時間與維護成本</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Certifications & Languages Section --- -->
+  <section class="section" id="certifications">
+    <div class="container">
+      <h2 class="section-title reveal">證照與語言 <span>Credentials</span></h2>
+      
+      <div class="cert-lang-grid">
+        <!-- Certifications Block -->
+        <div class="certs-wrapper reveal">
+          <h3 class="about-sub-title"><i class="fa-solid fa-award"></i> 專業證照</h3>
+          <div class="certs-grid">
+            <div class="glass-card cert-card">
+              <div class="cert-icon"><i class="fa-solid fa-diagram-project"></i></div>
+              <div class="cert-info">
+                <h4>PMP 專案管理師證照</h4>
+                <p>Project Management Institute</p>
+              </div>
+            </div>
+
+            <div class="glass-card cert-card">
+              <div class="cert-icon"><i class="fa-solid fa-drafting-compass"></i></div>
+              <div class="cert-info">
+                <h4>AutoCAD 專業工程繪圖證照</h4>
+                <p>Autodesk Certified Professional</p>
+              </div>
+            </div>
+
+            <div class="glass-card cert-card">
+              <div class="cert-icon"><i class="fa-solid fa-file-code"></i></div>
+              <div class="cert-info">
+                <h4>電腦軟體應用技術士</h4>
+                <p>勞動部技能檢定中心</p>
+              </div>
+            </div>
+
+            <div class="glass-card cert-card">
+              <div class="cert-icon"><i class="fa-solid fa-industry"></i></div>
+              <div class="cert-info">
+                <h4>Siemens PLC 相關認證</h4>
+                <p>西門子工業自動化系統認證</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Languages Block -->
+        <div class="langs-wrapper reveal">
+          <h3 class="about-sub-title"><i class="fa-solid fa-language"></i> 語言能力</h3>
+          <div class="langs-list">
+            <div class="glass-card lang-item">
+              <div class="lang-name-desc">
+                <h4>中文 Traditional Chinese</h4>
+                <p>母語 / Native Speaker</p>
+              </div>
+              <span class="lang-level-badge">Native</span>
+            </div>
+
+            <div class="glass-card lang-item">
+              <div class="lang-name-desc">
+                <h4>英文 English</h4>
+                <p>TOEIC 625 / 具備外商工作與溝通能力</p>
+              </div>
+              <span class="lang-level-badge">Professional</span>
+            </div>
+
+            <div class="glass-card lang-item">
+              <div class="lang-name-desc">
+                <h4>日文 Japanese</h4>
+                <p>N4 學習中 / Basic Communication</p>
+              </div>
+              <span class="lang-level-badge">N5 (Learning)</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Contact Section --- -->
+  <section class="section" id="contact">
+    <div class="container">
+      <h2 class="section-title reveal">聯絡我 <span>Contact Me</span></h2>
+      
+      <div class="contact-grid">
+        <div class="contact-sidebar reveal">
+          <div class="glass-card">
+            <h3 class="about-sub-title"><i class="fa-solid fa-paper-plane"></i> 聯絡資訊</h3>
+            <p class="contact-intro">
+              如果您對我的 OT & IT 整合背景感興趣，或者有專案合作、工作機會的諮詢，歡迎隨時透過表單或下方聯絡資訊與我聯繫！
+            </p>
+            <br>
+            <div class="contact-info-list">
+              <!-- Phone -->
+              <div class="contact-info-card">
+                <div class="contact-icon"><i class="fa-solid fa-mobile-screen-button"></i></div>
+                <div class="contact-details">
+                  <span>聯絡電話 Phone</span>
+                  <p>0912-345-678</p>
+                </div>
+              </div>
+              <!-- Email -->
+              <div class="contact-info-card">
+                <div class="contact-icon"><i class="fa-solid fa-envelope-open-text"></i></div>
+                <div class="contact-details">
+                  <span>電子郵件 Email</span>
+                  <a href="mailto:xxx@gmail.com">xxx@gmail.com</a>
+                </div>
+              </div>
+              <!-- Location -->
+              <div class="contact-info-card">
+                <div class="contact-icon"><i class="fa-solid fa-map-location-dot"></i></div>
+                <div class="contact-details">
+                  <span>居住地區 Location</span>
+                  <p>新北市板橋區 (New Taipei City, TW)</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Social Links -->
+            <br>
+            <div class="social-links">
+              <a href="https://github.com/xxxxx" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="GitHub">
+                <i class="fa-brands fa-github"></i>
+              </a>
+              <a href="https://linkedin.com/in/xxxxx" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn">
+                <i class="fa-brands fa-linkedin-in"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form side -->
+        <div class="contact-form-wrapper reveal">
+          <div class="glass-card">
+            <h3 class="about-sub-title"><i class="fa-solid fa-envelope"></i> 發送訊息</h3>
+            
+            <form id="contact-form" class="contact-form">
+              <div class="form-row">
+                <div class="input-group">
+                  <input type="text" id="name" required placeholder=" " class="form-input">
+                  <label for="name" class="form-label">您的姓名 Name *</label>
+                </div>
+                <div class="input-group">
+                  <input type="email" id="email" required placeholder=" " class="form-input">
+                  <label for="email" class="form-label">您的電子郵件 Email *</label>
+                </div>
+              </div>
+              
+              <div class="input-group">
+                <textarea id="message" required placeholder=" " class="form-input"></textarea>
+                <label for="message" class="form-label">訊息內容 Message *</label>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-submit">
+                <span class="btn-text"><i class="fa-solid fa-paper-plane"></i> 送出聯絡訊息</span>
+                <span class="btn-loader"></span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- --- Toast Notification Container --- -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- --- Footer --- -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-copy">
+        &copy; 2026 黃宇豪 Yu-Hao Huang. All rights reserved.
+      </div>
+      <a href="#home" class="back-to-top">
+        回到最上方 <i class="fa-solid fa-arrow-up"></i>
+      </a>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
